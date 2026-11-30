@@ -7,7 +7,7 @@ description: 2026 年个人自建 VPN 教程与使用避坑笔记，包含 VLESS
 # VPN 搭建与使用指南（2026 个人实测笔记）
 
 > GitHub 仓库主页：[bujiwa/vpn](https://github.com/bujiwa/vpn)  
-> 最后核对日期：<!-- LAST_CHECKED -->2026-11-27<!-- /LAST_CHECKED -->
+> 最后核对日期：<!-- LAST_CHECKED -->2026-11-30<!-- /LAST_CHECKED -->
 
 这里是个人整理的 **VPN / 科学上网 / 自建梯子** 实战笔记，覆盖 2026 年主流抗封锁协议搭建、全平台客户端配置，以及“自建 vs 现成服务”的真实对比体验。
 
