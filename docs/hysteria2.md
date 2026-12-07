@@ -6,7 +6,7 @@ description: 基于 QUIC/UDP 的 Hysteria2 高速 VPN 自建教程，适合晚�
 
 # Hysteria2 自建高速 VPN 教程
 
-> 返回首页：[VPN 搭建与使用指南](./index.html) | [GitHub 仓库](https://github.com/bujiwa/vpn)
+> 返回首页：[VPN 搭建与使用指南](./index.md) | [GitHub 仓库](https://github.com/bujiwa/vpn)
 
 如果你的 VPS 线路一般、晚高峰丢包严重，传统 TCP 协议的 **VPN**（如普通 V2Ray）速度往往会断崖式下跌。**Hysteria2** 基于改良版 QUIC（UDP）协议，在高丢包网络环境下提速非常明显，非常适合拿来做“垃圾线路救星”或高速备用 VPN。
 
@@ -64,11 +64,11 @@ systemctl status hysteria-server.service
 
 ## 四、使用 Hysteria2 的真实注意事项
 
-1. **运营商 UDP QoS**：部分地区宽带或校园网在晚高峰会对 UDP 限速，遇到时可以尝试配置端口跳跃（Port Hopping）或切回 [VLESS + Reality](./vless-reality.html)。
+1. **运营商 UDP QoS**：部分地区宽带或校园网在晚高峰会对 UDP 限速，遇到时可以尝试配置端口跳跃（Port Hopping）或切回 [VLESS + Reality](./vless-reality.md)。
 2. **带宽参数填写**：在 Clash Verge Rev / Shadowrocket / v2rayN 客户端里，建议如实填写你本地宽带的上下行速率（`up` / `down`），乱填极大值反而容易触发拥塞和断流。
 
 ---
 
 ## 不想折腾服务器？
 
-想省去买 VPS、配证书、调端口跳跃的麻烦，可以直接看我在首页整理的现成 VPN / 梯子使用体验与避坑建议：[返回 VPN 指南首页](./index.html)。
+想省去买 VPS、配证书、调端口跳跃的麻烦，可以直接看我在首页整理的现成 VPN / 梯子使用体验与避坑建议：[返回 VPN 指南首页](./index.md)。

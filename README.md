@@ -1,7 +1,7 @@
 # VPN 搭建与使用指南（2026 个人实测笔记）
 
 > 在线阅读版（GitHub Pages）：[https://bujiwa.github.io/vpn/](https://bujiwa.github.io/vpn/)  
-> 最后核对日期：<!-- LAST_CHECKED -->2026-11-30<!-- /LAST_CHECKED -->
+> 最后核对日期：<!-- LAST_CHECKED -->2026-12-07<!-- /LAST_CHECKED -->
 
 这份仓库主要是我自己这几年折腾 **VPN / 科学上网 / 自建梯子** 攒下来的一份笔记。平时经常有朋友问“怎么自己搭一个稳定的 VPN”、“为什么以前能用的协议现在连不上了”、“不想自己维护服务器有没有省心的替代方案”，索性全部整理到 GitHub 上，方便自己查阅，也顺便给刚入门的同学少踩点坑。
 

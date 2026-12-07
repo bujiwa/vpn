@@ -6,7 +6,7 @@ description: 2026 最新 VLESS + Reality 自建个人 VPN 详细教程，无需�
 
 # VLESS + Reality 自建个人 VPN 教程（免域名）
 
-> 返回首页：[VPN 搭建与使用指南](./index.html) | [GitHub 仓库](https://github.com/bujiwa/vpn)
+> 返回首页：[VPN 搭建与使用指南](./index.md) | [GitHub 仓库](https://github.com/bujiwa/vpn)
 
 **VLESS + Reality** 是目前（2026 年）个人自建 **VPN** 最省心、抗封锁能力最强的方案之一。它最大的优点是**不需要自己买域名，也不需要申请 SSL 证书**，直接把 VPN 流量伪装成访问大型正规 HTTPS 网站的正常 TLS 握手，隐蔽性远超传统代理协议。
 
@@ -110,10 +110,10 @@ systemctl status xray
 
 - **伪装目标域名（dest / serverNames）**：尽量挑选支持 **TLS 1.3 + H2**、且和你的 VPS 同地区或延迟较低的大型网站，不要挑冷门小站。
 - **时间同步**：客户端和服务器系统时间误差超过 90 秒会导致握手失败，建议在 VPS 上确认 `timedatectl` 时间准确。
-- **客户端选择**：详见 [全平台 VPN 客户端配置指南](./clients.html)。
+- **客户端选择**：详见 [全平台 VPN 客户端配置指南](./clients.md)。
 
 ---
 
 ## 懒得折腾自建 VPN？
 
-如果只是日常查资料、用 ChatGPT 或看流媒体，自己维护 VPS 的成本和精力其实不低。我目前是自建当备用，主力用现成的平价 VPN 服务，具体避坑经验和个人在用方案整理在首页：[查看 VPN 省心替代方案](./index.html)。
+如果只是日常查资料、用 ChatGPT 或看流媒体，自己维护 VPS 的成本和精力其实不低。我目前是自建当备用，主力用现成的平价 VPN 服务，具体避坑经验和个人在用方案整理在首页：[查看 VPN 省心替代方案](./index.md)。

@@ -7,3 +7,7 @@ lang: zh-CN
 show_downloads: false
 plugins:
   - jekyll-seo-tag
+  - jekyll-relative-links
+relative_links:
+  enabled: true
+  collections: true

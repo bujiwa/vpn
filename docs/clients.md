@@ -6,7 +6,7 @@ description: 2026 年 Windows、macOS、iOS 与 Android 全平台开源 VPN 客�
 
 # 全平台 VPN 客户端推荐与配置指南
 
-> 返回首页：[VPN 搭建与使用指南](./index.html) | [GitHub 仓库](https://github.com/bujiwa/vpn)
+> 返回首页：[VPN 搭建与使用指南](./index.md) | [GitHub 仓库](https://github.com/bujiwa/vpn)
 
 无论你是自己搭建个人 **VPN**，还是使用现成的 VPN / 机场订阅，选对客户端都非常关键。下面按系统整理目前（2026 年）主流、开源、好用的客户端软件，避免在搜索引擎误下带广告或木马的假安装包。
 
@@ -52,5 +52,5 @@ iOS 安装代理类 VPN 客户端需要准备一个**非中国大陆区的 Apple
 
 ## 还没有可用节点？
 
-- 想自己动手搭：从 [VLESS + Reality 教程](./vless-reality.html) 开始；
-- 想省心直接用（带全平台客户端和一键订阅）：参考我在首页整理的个人在用 VPN 方案 → [查看 VPN 指南首页](./index.html)。
+- 想自己动手搭：从 [VLESS + Reality 教程](./vless-reality.md) 开始；
+- 想省心直接用（带全平台客户端和一键订阅）：参考我在首页整理的个人在用 VPN 方案 → [查看 VPN 指南首页](./index.md)。

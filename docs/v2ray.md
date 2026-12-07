@@ -6,7 +6,7 @@ description: V2Ray 与 Xray 自建 VPN 教程，详解 WebSocket + TLS + Cloudfl
 
 # V2Ray / Xray 自建 VPN 教程（WS + TLS + CDN）
 
-> 返回首页：[VPN 搭建与使用指南](./index.html) | [GitHub 仓库](https://github.com/bujiwa/vpn)
+> 返回首页：[VPN 搭建与使用指南](./index.md) | [GitHub 仓库](https://github.com/bujiwa/vpn)
 
 **V2Ray**（以及目前更活跃的分支 **Xray**）是过去几年最经典的 **VPN** 代理内核。现在单纯的 VMess 裸奔不建议再用，但 **VLESS/VMess + WebSocket + TLS + CDN（如 Cloudflare）** 依然是非常实用的方案——最大价值在于：**哪怕你的 VPS IP 被拦截了，套上 CDN 后依然能救活继续用**。
 
@@ -32,7 +32,7 @@ description: V2Ray 与 Xray 自建 VPN 教程，详解 WebSocket + TLS + Cloudfl
 
 ## 三、核心配置要点
 
-1. **安装 Xray/V2Ray**（参考 [VLESS + Reality 教程](./vless-reality.html) 中的官方脚本）。
+1. **安装 Xray/V2Ray**（参考 [VLESS + Reality 教程](./vless-reality.md) 中的官方脚本）。
 2. **服务端监听本地回环端口**（例如 `127.0.0.1:10000`），传输方式选 `ws`（WebSocket），设置一个不易被猜到的 `path`（如 `/assets-stream-9x2a`）。
 3. **前端用 Caddy 或 Nginx 反代**：
    - 正常网页访问返回静态页面（伪装成普通博客/工具站）；
@@ -57,4 +57,4 @@ vpn.your-domain.com {
 - **优点**：抗封锁极强，IP 被墙也能救活，非常适合作为“保底备用 VPN”。
 - **缺点**：走免费 Cloudflare CDN 时，国内晚高峰延迟通常较高、速度一般，不太适合当日常高速主力。
 
-如果你更看重日常看视频、查资料、用 AI 的流畅体验，又不想花高价买 CN2 线路自建，可以参考首页我整理的自用平价方案：[查看 VPN 省心方案](./index.html)。
+如果你更看重日常看视频、查资料、用 AI 的流畅体验，又不想花高价买 CN2 线路自建，可以参考首页我整理的自用平价方案：[查看 VPN 省心方案](./index.md)。

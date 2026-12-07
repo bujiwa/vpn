@@ -6,7 +6,7 @@ description: 详解 Shadowsocks (SS/SS-2022)、SSR 与 Trojan 协议在 2026 年
 
 # Shadowsocks / Trojan 自建 VPN 与现状说明
 
-> 返回首页：[VPN 搭建与使用指南](./index.html) | [GitHub 仓库](https://github.com/bujiwa/vpn)
+> 返回首页：[VPN 搭建与使用指南](./index.md) | [GitHub 仓库](https://github.com/bujiwa/vpn)
 
 很多人在搜索 **VPN 搭建教程** 时，最先看到的往往是 Shadowsocks（SS）、SSR 或 Trojan 的老文章。这一页专门把这几个传统协议在 **2026 年的真实可用情况** 说清楚，避免新手走弯路。
 
@@ -31,11 +31,11 @@ description: 详解 Shadowsocks (SS/SS-2022)、SSR 与 Trojan 协议在 2026 年
 - 服务端需要同时运行一个正常的 Web 回落站点（Fallback）。
 
 ### 为什么现在新手更推荐 Reality？
-Trojan 本身依然可用，但你需要额外买域名、配证书和回落站点；而 [VLESS + Reality](./vless-reality.html) 直接省掉了域名和证书环节，配置更简单、隐蔽性也更好。
+Trojan 本身依然可用，但你需要额外买域名、配证书和回落站点；而 [VLESS + Reality](./vless-reality.md) 直接省掉了域名和证书环节，配置更简单、隐蔽性也更好。
 
 ---
 
 ## 三、选型建议总结
 
-1. **想自己搭个人 VPN**：优先选 [VLESS + Reality](./vless-reality.html) 或 [Hysteria2](./hysteria2.html)。
-2. **想要现成稳定、免维护的 VPN**：直接看我在首页分享的真实使用经验：[返回 VPN 指南首页](./index.html)。
+1. **想自己搭个人 VPN**：优先选 [VLESS + Reality](./vless-reality.md) 或 [Hysteria2](./hysteria2.md)。
+2. **想要现成稳定、免维护的 VPN**：直接看我在首页分享的真实使用经验：[返回 VPN 指南首页](./index.md)。
