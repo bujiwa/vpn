@@ -93,6 +93,14 @@
 
 **快捷入口**：不想折腾自建服务器的朋友，可以直接试试我日常在用的 **[白菜云官网](https://bz1.52bcy.xyz/#/register?code=UdXtT21s)**（邀请码 `UdXtT21s`，新客首单 7 折码 `bcy70`，折后 10.5 元/月起）。
 
+
+## 延伸阅读与专题手册
+
+如果你需要更详细的分场景排查笔记与客户端图文配置，也可以参考这两个持续更新的中文专题站：
+
+- **AI 工具网络与防封指南**：[ainetguide.org](https://ainetguide.org/)（汇总国内使用 Claude、Claude Code、ChatGPT、Cursor、Gemini 的代理配置与报错排查）
+- **开源代理客户端中文手册**：[openneta.org](https://openneta.org/)（汇总 FlClash、Clash Verge Rev、Shadowrocket、v2rayN 的下载安装与订阅排错）
+
 ## 免责声明
 
 本仓库所有内容仅用于网络技术学习、个人跨境办公、学术资料检索与隐私安全研究，请严格遵守所在国家或地区的相关法律法规。
